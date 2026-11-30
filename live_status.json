@@ -1,6 +1,7 @@
 {
-  "updated": "2026-11-30T01:00:55.905586+00:00",
+  "updated": "2026-11-30T01:10:44.040700+00:00",
   "live": [
-    "PaladinArcade"
+    "PaladinArcade",
+    "laser_los"
   ]
 }
