@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-08T22:12:16.655029+00:00",
+  "updated": "2026-12-08T22:23:17.857525+00:00",
   "live": [
-    "PingTheNet"
+    "PingTheNet",
+    "laser_los"
   ]
 }
